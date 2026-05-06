@@ -1,0 +1,29 @@
+(
+    name: "M_BaseMaterial",
+    domain: Surface,
+    shading_model: Lit,
+    two_sided: false,
+    base_color_texture: Some("assets/270555-200.png"),
+    normal_texture: None,
+    orm_texture: None,
+    emissive_texture: None,
+    base_color_tint: (
+        r: 0.61,
+        g: 0.4,
+        b: 0.45,
+        a: 0.5,
+    ),
+    emissive_color: (
+        r: 0.38,
+        g: 0.45,
+        b: 0.57,
+        a: 1.0,
+    ),
+    roughness: 0.42,
+    metallic: 1.0,
+    normal_strength: 8.0,
+    uv_scale: (
+        x: 10.42,
+        y: 13.01,
+    ),
+)

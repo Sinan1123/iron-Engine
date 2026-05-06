@@ -1,0 +1,11 @@
+[build]
+target = "x86_64-pc-windows-gnu"
+jobs = 1
+
+[env]
+VCINSTALLDIR = "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC"
+WindowsSdkDir = "C:/Program Files (x86)/Windows Kits/10"
+
+[target.x86_64-pc-windows-gnu]
+linker = "C:/msys64/ucrt64/bin/gcc.exe"
+ar = "C:/msys64/ucrt64/bin/ar.exe"

@@ -1,0 +1,29 @@
+(
+    name: "M_NewMaterial",
+    domain: Landscape,
+    shading_model: Lit,
+    two_sided: false,
+    base_color_texture: Some("assets/screenshot_20260331_230955.png"),
+    normal_texture: Some("assets/screenshot_20260331_230955.png"),
+    orm_texture: Some("assets/screenshot_20260331_230955.png"),
+    emissive_texture: None,
+    base_color_tint: (
+        r: 1.0,
+        g: 1.0,
+        b: 1.0,
+        a: 1.0,
+    ),
+    emissive_color: (
+        r: 0.0,
+        g: 0.0,
+        b: 0.0,
+        a: 1.0,
+    ),
+    roughness: 0.87,
+    metallic: 0.0,
+    normal_strength: 1.0,
+    uv_scale: (
+        x: 69.3,
+        y: 43.6,
+    ),
+)
